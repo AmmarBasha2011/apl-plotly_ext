@@ -11018,7 +11018,6 @@ PLOTLY_EXT_FUNCS = {
     "بلوتلي_ميدالس_لونج": "plotly.data.medals_long",
     "بلوتلي_ميدالس_ود": "plotly.data.medals_wide",
     "بلوتلي_ميدين": "plotly.graph_objects.Box.median",
-    "بلوتلي_ميرج_لون_و_أباسيتي": "plotly.matplotlylib.mpltools.merge_color_and_opacity",
     "بلوتلي_ميسور": "plotly.graph_objects.Waterfall.measure",
     "بلوتلي_ميش_3_د_أباسيتي": "plotly.graph_objects.Mesh3d.opacity",
     "بلوتلي_ميش_3_د_أوتوكولورسكال": "plotly.graph_objects.Mesh3d.autocolorscale",
